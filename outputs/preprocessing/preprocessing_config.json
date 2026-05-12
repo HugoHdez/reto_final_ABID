@@ -1,0 +1,94 @@
+{
+  "random_state": 42,
+  "validation_size": 0.2,
+  "id_col": "id",
+  "label_col": "label",
+  "label_bin_col": "label_bin",
+  "text_col": "statement",
+  "clean_text_col": "statement_clean",
+  "text_combined_col": "text_combined",
+  "categorical_cols": [
+    "subject",
+    "speaker",
+    "speaker_job",
+    "state_info",
+    "party_affiliation"
+  ],
+  "low_cardinality_threshold": 25,
+  "number_strategy": "keep",
+  "lowercase_text": true,
+  "remove_punctuation": false,
+  "apply_stemming": false,
+  "apply_lemmatization": false,
+  "tfidf_text_source": "text_combined",
+  "word_ngram_range": [
+    1,
+    2
+  ],
+  "word_min_df": 2,
+  "word_max_df": 0.95,
+  "word_max_features": 80000,
+  "char_ngram_range": [
+    3,
+    5
+  ],
+  "char_max_features": 60000,
+  "use_target_encoding": false,
+  "target_encoding_smoothing": 20.0,
+  "target_encoding_folds": 5,
+  "output_dir": "outputs\\preprocessing",
+  "train_path": "2025-26-false-political-claim-detection\\train.csv",
+  "test_path": "2025-26-false-political-claim-detection\\test_nolabel.csv",
+  "created_text_feature_cols": [
+    "char_count",
+    "word_count",
+    "unique_word_count",
+    "avg_word_length",
+    "punctuation_count",
+    "exclamation_count",
+    "question_count",
+    "uppercase_ratio",
+    "digit_count",
+    "digit_ratio",
+    "contains_url",
+    "contains_number",
+    "stopword_ratio",
+    "lexical_diversity"
+  ],
+  "cat_clean_cols": [
+    "subject_clean",
+    "subject_primary",
+    "speaker_clean",
+    "speaker_job_clean",
+    "state_info_clean",
+    "party_affiliation_clean"
+  ],
+  "numeric_feature_cols": [
+    "char_count",
+    "word_count",
+    "unique_word_count",
+    "avg_word_length",
+    "punctuation_count",
+    "exclamation_count",
+    "question_count",
+    "uppercase_ratio",
+    "digit_count",
+    "digit_ratio",
+    "contains_url",
+    "contains_number",
+    "stopword_ratio",
+    "lexical_diversity",
+    "statement_missing",
+    "subject_count"
+  ],
+  "low_card_cols": [
+    "party_affiliation_clean"
+  ],
+  "high_card_cols": [
+    "subject_clean",
+    "subject_primary",
+    "speaker_clean",
+    "speaker_job_clean",
+    "state_info_clean"
+  ]
+}
